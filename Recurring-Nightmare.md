@@ -1,0 +1,1 @@
+Outlining the current state of affairs, and some solutions, to task recurrence shortcomings
